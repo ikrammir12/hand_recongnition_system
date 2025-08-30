@@ -1,0 +1,14 @@
+# Ignore virtual environments
+cv/
+venv/
+.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# VSCode settings (optional to keep)
+.vscode/
